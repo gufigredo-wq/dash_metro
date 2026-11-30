@@ -1,0 +1,148 @@
+Estacao,DiaSemana,DiaSemanaNum,MediaDiaria
+Acesso Norte,Domingo,7,11475.0
+Acesso Norte,Quarta,3,30320.0
+Acesso Norte,Quinta,4,29819.0
+Acesso Norte,Segunda,1,29843.0
+Acesso Norte,Sexta,5,30130.0
+Acesso Norte,Sábado,6,20140.0
+Acesso Norte,Terça,2,30853.0
+Aeroporto,Domingo,7,12925.0
+Aeroporto,Quarta,3,36180.0
+Aeroporto,Quinta,4,35668.0
+Aeroporto,Segunda,1,36009.0
+Aeroporto,Sexta,5,36473.0
+Aeroporto,Sábado,6,22355.0
+Aeroporto,Terça,2,36693.0
+Bairro da Paz,Domingo,7,2270.0
+Bairro da Paz,Quarta,3,6052.0
+Bairro da Paz,Quinta,4,6015.0
+Bairro da Paz,Segunda,1,5938.0
+Bairro da Paz,Sexta,5,6170.0
+Bairro da Paz,Sábado,6,3952.0
+Bairro da Paz,Terça,2,6161.0
+Bom Juá,Domingo,7,2247.0
+Bom Juá,Quarta,3,6167.0
+Bom Juá,Quinta,4,6074.0
+Bom Juá,Segunda,1,6056.0
+Bom Juá,Sexta,5,6247.0
+Bom Juá,Sábado,6,4415.0
+Bom Juá,Terça,2,6262.0
+Bonocô,Domingo,7,2542.0
+Bonocô,Quarta,3,7633.0
+Bonocô,Quinta,4,7509.0
+Bonocô,Segunda,1,7408.0
+Bonocô,Sexta,5,7562.0
+Bonocô,Sábado,6,4787.0
+Bonocô,Terça,2,7723.0
+Brotas,Domingo,7,3024.0
+Brotas,Quarta,3,11437.0
+Brotas,Quinta,4,11175.0
+Brotas,Segunda,1,10967.0
+Brotas,Sexta,5,10845.0
+Brotas,Sábado,6,6439.0
+Brotas,Terça,2,11718.0
+CAB,Domingo,7,591.0
+CAB,Quarta,3,5330.0
+CAB,Quinta,4,5177.0
+CAB,Segunda,1,5151.0
+CAB,Sexta,5,5005.0
+CAB,Sábado,6,1398.0
+CAB,Terça,2,5473.0
+Campinas,Domingo,7,3950.0
+Campinas,Quarta,3,13401.0
+Campinas,Quinta,4,13197.0
+Campinas,Segunda,1,13294.0
+Campinas,Sexta,5,13371.0
+Campinas,Sábado,6,8351.0
+Campinas,Terça,2,13634.0
+Campo da Pólvora,Domingo,7,4509.0
+Campo da Pólvora,Quarta,3,12415.0
+Campo da Pólvora,Quinta,4,11627.0
+Campo da Pólvora,Segunda,1,11190.0
+Campo da Pólvora,Sexta,5,10162.0
+Campo da Pólvora,Sábado,6,6663.0
+Campo da Pólvora,Terça,2,11872.0
+DETRAN,Domingo,7,2619.0
+DETRAN,Quarta,3,8124.0
+DETRAN,Quinta,4,7770.0
+DETRAN,Segunda,1,7934.0
+DETRAN,Sexta,5,8110.0
+DETRAN,Sábado,6,4477.0
+DETRAN,Terça,2,8158.0
+Flamboyant,Domingo,7,2327.0
+Flamboyant,Quarta,3,10919.0
+Flamboyant,Quinta,4,10538.0
+Flamboyant,Segunda,1,10594.0
+Flamboyant,Sexta,5,10289.0
+Flamboyant,Sábado,6,5287.0
+Flamboyant,Terça,2,11078.0
+Imbuí,Domingo,7,5751.0
+Imbuí,Quarta,3,19325.0
+Imbuí,Quinta,4,19051.0
+Imbuí,Segunda,1,18667.0
+Imbuí,Sexta,5,19142.0
+Imbuí,Sábado,6,11033.0
+Imbuí,Terça,2,19742.0
+Lapa,Domingo,7,12778.0
+Lapa,Quarta,3,45601.0
+Lapa,Quinta,4,43962.0
+Lapa,Segunda,1,45559.0
+Lapa,Sexta,5,45382.0
+Lapa,Sábado,6,30374.0
+Lapa,Terça,2,47628.0
+Mussurunga,Domingo,7,10077.0
+Mussurunga,Quarta,3,26840.0
+Mussurunga,Quinta,4,26493.0
+Mussurunga,Segunda,1,26576.0
+Mussurunga,Sexta,5,27108.0
+Mussurunga,Sábado,6,16570.0
+Mussurunga,Terça,2,27541.0
+Pernambués,Domingo,7,4577.0
+Pernambués,Quarta,3,17252.0
+Pernambués,Quinta,4,17142.0
+Pernambués,Segunda,1,16696.0
+Pernambués,Sexta,5,17243.0
+Pernambués,Sábado,6,9378.0
+Pernambués,Terça,2,17601.0
+Pirajá,Domingo,7,8999.0
+Pirajá,Quarta,3,26821.0
+Pirajá,Quinta,4,26429.0
+Pirajá,Segunda,1,26349.0
+Pirajá,Sexta,5,26830.0
+Pirajá,Sábado,6,17503.0
+Pirajá,Terça,2,27399.0
+Pituaçu,Domingo,7,4903.0
+Pituaçu,Quarta,3,19325.0
+Pituaçu,Quinta,4,18890.0
+Pituaçu,Segunda,1,18797.0
+Pituaçu,Sexta,5,18804.0
+Pituaçu,Sábado,6,10276.0
+Pituaçu,Terça,2,19820.0
+Retiro,Domingo,7,1242.0
+Retiro,Quarta,3,4292.0
+Retiro,Quinta,4,4258.0
+Retiro,Segunda,1,4205.0
+Retiro,Sexta,5,4292.0
+Retiro,Sábado,6,2672.0
+Retiro,Terça,2,4408.0
+Rodoviária,Domingo,7,10155.0
+Rodoviária,Quarta,3,33896.0
+Rodoviária,Quinta,4,33310.0
+Rodoviária,Segunda,1,33655.0
+Rodoviária,Sexta,5,34069.0
+Rodoviária,Sábado,6,19642.0
+Rodoviária,Terça,2,34794.0
+Tamburugy,Domingo,7,3216.0
+Tamburugy,Quarta,3,8828.0
+Tamburugy,Quinta,4,8563.0
+Tamburugy,Segunda,1,8364.0
+Tamburugy,Sexta,5,8572.0
+Tamburugy,Sábado,6,5005.0
+Tamburugy,Terça,2,9160.0
+Águas Claras,Domingo,7,11147.0
+Águas Claras,Quarta,3,31359.0
+Águas Claras,Quinta,4,30988.0
+Águas Claras,Segunda,1,31404.0
+Águas Claras,Sexta,5,31531.0
+Águas Claras,Sábado,6,20715.0
+Águas Claras,Terça,2,32237.0

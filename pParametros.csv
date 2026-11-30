@@ -1,0 +1,11 @@
+Parametro,Valor,Unidade,Fonte
+JoulesPorPasso,3.0,J,"Pavegen, FAQs"
+JoulesPorPassagemToquio,0.94,J,"SMFG, SAFE n. 73 (2008), tab. 2"
+PassoMetros,0.75,m,Hipótese de projeto do relatório
+Aproveitamento,0.75,fração,Hipótese de projeto do relatório
+PrevisaoCTBPernambues,15000.0,usuários/dia,"CTB (Bahia, 2021)"
+Luminarias5x10W,0.95,kWh/dia,"5 luminárias de 10 W, 5h à meia-noite"
+FracaoAtingeFaixa_Rede41,0.6,fração,Documento das 41 passarelas
+PassosSobrePlacas_Rede41,4.0,passos,Documento das 41 passarelas
+SubstituiCompra_Rede41,0.8,fração,Documento das 41 passarelas
+TarifaHipotetica_Rede41,1.0,R$/kWh,Documento das 41 passarelas
